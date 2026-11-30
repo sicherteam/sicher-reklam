@@ -1,6 +1,24 @@
 {
-  "updatedAt": "30.11.2026, 09:57:48",
+  "updatedAt": "30.11.2026, 10:36:10",
   "leads": [
+    {
+      "id": "lsa:3226096935:354736816",
+      "Musteri": "+436766451116",
+      "Telefon": "+436766451116",
+      "Telefon2": null,
+      "Hizmet": "xcat:service_area_business_mover",
+      "Konum": "Baden",
+      "Tarih": "30.11.2026 12:30",
+      "Mesaj": "-",
+      "conversations": [],
+      "conversationCount": 0,
+      "lastConversationId": null,
+      "telegramSent": true,
+      "googleLeadId": "354736816",
+      "googleLeadResource": "customers/3226096935/localServicesLeads/354736816",
+      "leadType": "PHONE_CALL",
+      "leadStatus": "ACTIVE"
+    },
     {
       "id": "lsa:3226096935:354713730",
       "Musteri": "+436763770942",
