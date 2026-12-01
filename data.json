@@ -1,6 +1,31 @@
 {
-  "updatedAt": "30.11.2026, 23:22:39",
+  "updatedAt": "1.12.2026, 09:06:10",
   "leads": [
+    {
+      "id": "lsa:3226096935:354674066",
+      "Musteri": "Martin Ernst",
+      "Telefon": "+4369919208679",
+      "Telefon2": null,
+      "Hizmet": "moving_transportation",
+      "Konum": "Tulln an der Donau",
+      "Tarih": "01.12.2026 11:00",
+      "Mesaj": "Guten Tag. Ich bräuchte einenUmzug einer psychologischen Praxis innerhalb Tullns an einem Samstag. Bitte um Info Danke. Martin Ernst",
+      "conversations": [
+        {
+          "id": "3420031385",
+          "date": "2026-12-01 11:00:28.565951",
+          "time": "11:00",
+          "text": "Guten Tag. Ich bräuchte einenUmzug einer psychologischen Praxis innerhalb Tullns an einem Samstag. Bitte um Info Danke. Martin Ernst"
+        }
+      ],
+      "conversationCount": 1,
+      "lastConversationId": "3420031385",
+      "telegramSent": true,
+      "googleLeadId": "354674066",
+      "googleLeadResource": "customers/3226096935/localServicesLeads/354674066",
+      "leadType": "MESSAGE",
+      "leadStatus": "NEW"
+    },
     {
       "id": "lsa:3226096935:354422852",
       "Musteri": "Sena Kriemhild",
