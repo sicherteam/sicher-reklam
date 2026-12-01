@@ -1,6 +1,49 @@
 {
-  "updatedAt": "1.12.2026, 09:06:10",
+  "updatedAt": "1.12.2026, 11:56:24",
   "leads": [
+    {
+      "id": "lsa:3226096935:354997387",
+      "Musteri": "+436764197971",
+      "Telefon": "+436764197971",
+      "Telefon2": null,
+      "Hizmet": "xcat:service_area_business_mover",
+      "Konum": "Kottingbrunn",
+      "Tarih": "01.12.2026 13:49",
+      "Mesaj": "https://whatsapp.com/dl/\n\n‎Chatten wir auf WhatsApp! Damit können wir uns schnell, einfach, sicher und kostenlos Nachrichten schicken und anrufen. Hol es dir hier:\n\nhttps://whatsapp.com/dl/\n\n‎Chatten wir auf WhatsApp! Damit können wir uns schnell, einfach, sicher und kostenlos Nachrichten schicken und anrufen. Hol es dir hier:",
+      "conversations": [
+        {
+          "id": "3419123874",
+          "date": "2026-12-01 13:53:49.776618",
+          "time": "13:53",
+          "text": "https://whatsapp.com/dl/"
+        },
+        {
+          "id": "3419484172",
+          "date": "2026-12-01 13:53:51.044493",
+          "time": "13:53",
+          "text": "‎Chatten wir auf WhatsApp! Damit können wir uns schnell, einfach, sicher und kostenlos Nachrichten schicken und anrufen. Hol es dir hier:"
+        },
+        {
+          "id": "3420045878",
+          "date": "2026-12-01 13:53:58.364658",
+          "time": "13:53",
+          "text": "https://whatsapp.com/dl/"
+        },
+        {
+          "id": "3420044444",
+          "date": "2026-12-01 13:53:59.056669",
+          "time": "13:53",
+          "text": "‎Chatten wir auf WhatsApp! Damit können wir uns schnell, einfach, sicher und kostenlos Nachrichten schicken und anrufen. Hol es dir hier:"
+        }
+      ],
+      "conversationCount": 4,
+      "lastConversationId": "3420044444",
+      "telegramSent": true,
+      "googleLeadId": "354997387",
+      "googleLeadResource": "customers/3226096935/localServicesLeads/354997387",
+      "leadType": "PHONE_CALL",
+      "leadStatus": "ACTIVE"
+    },
     {
       "id": "lsa:3226096935:354674066",
       "Musteri": "Martin Ernst",
@@ -24,7 +67,8 @@
       "googleLeadId": "354674066",
       "googleLeadResource": "customers/3226096935/localServicesLeads/354674066",
       "leadType": "MESSAGE",
-      "leadStatus": "NEW"
+      "leadStatus": "NEW",
+      "isMessageUpdate": false
     },
     {
       "id": "lsa:3226096935:354422852",
