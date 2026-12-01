@@ -1,6 +1,31 @@
 {
-  "updatedAt": "1.12.2026, 12:09:27",
+  "updatedAt": "1.12.2026, 21:01:25",
   "leads": [
+    {
+      "id": "lsa:3226096935:354835121",
+      "Musteri": "+436603513153",
+      "Telefon": "+436603513153",
+      "Telefon2": null,
+      "Hizmet": "moving_transportation",
+      "Konum": "Burgenland",
+      "Tarih": "01.12.2026 22:58",
+      "Mesaj": "Hallo, wir benötigen Hilfe bei der Beförderung von folgenden Gegenständen: https://www.willhaben.at/iad/kaufen-und-verkaufen/d/holz-moebel-tisch-7sessel-2-sessel-mit-lehnen-komode-2wirtrinenschrank-1686518085/ Nach 7342 Kaisersdorf. Was würde das kosten? Lg Natalie Kneisz",
+      "conversations": [
+        {
+          "id": "3419719852",
+          "date": "2026-12-01 22:58:31.095375",
+          "time": "22:58",
+          "text": "Hallo, wir benötigen Hilfe bei der Beförderung von folgenden Gegenständen: https://www.willhaben.at/iad/kaufen-und-verkaufen/d/holz-moebel-tisch-7sessel-2-sessel-mit-lehnen-komode-2wirtrinenschrank-1686518085/ Nach 7342 Kaisersdorf. Was würde das kosten? Lg Natalie Kneisz"
+        }
+      ],
+      "conversationCount": 1,
+      "lastConversationId": "3419719852",
+      "telegramSent": true,
+      "googleLeadId": "354835121",
+      "googleLeadResource": "customers/3226096935/localServicesLeads/354835121",
+      "leadType": "MESSAGE",
+      "leadStatus": "NEW"
+    },
     {
       "id": "lsa:3226096935:354997387",
       "Musteri": "+436764197971",
