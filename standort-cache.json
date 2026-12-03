@@ -208,7 +208,9 @@
   "354736816": "Baden",
   "354835121": "Burgenland",
   "354997387": "Kottingbrunn",
+  "355160528": "Furth bei Göttweig",
   "355282218": "Wien",
+  "355471840": "Furth bei Göttweig",
   "06764276386": "Amstetten",
   "067761174354": "Oberwart",
   "06602763633": "Eisenstadt",
@@ -407,5 +409,6 @@
   "06766451116": "Baden",
   "06764197971": "Kottingbrunn",
   "06603513153": "Burgenland",
-  "06604415885": "Wien"
+  "06604415885": "Wien",
+  "06763179145": "Furth bei Göttweig"
 }
