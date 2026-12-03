@@ -1,6 +1,49 @@
 {
-  "updatedAt": "2.12.2026, 10:21:14",
+  "updatedAt": "3.12.2026, 08:01:42",
   "leads": [
+    {
+      "id": "lsa:3226096935:355471840",
+      "Musteri": "+436763179145",
+      "Telefon": "+436763179145",
+      "Telefon2": null,
+      "Hizmet": "mover_other",
+      "Konum": "-",
+      "Tarih": "03.12.2026 09:58",
+      "Mesaj": "Guten Tag, ich benötige Hilfe beim Möbeltransport und möchte mich diesbezüglich über die Kosten informieren. Mit freundlichen Grüßen Marion Palm",
+      "conversations": [
+        {
+          "id": "3420846278",
+          "date": "2026-12-03 09:58:59.946267",
+          "time": "09:58",
+          "text": "Guten Tag, ich benötige Hilfe beim Möbeltransport und möchte mich diesbezüglich über die Kosten informieren. Mit freundlichen Grüßen Marion Palm"
+        }
+      ],
+      "conversationCount": 1,
+      "lastConversationId": "3420846278",
+      "telegramSent": true,
+      "googleLeadId": "355471840",
+      "googleLeadResource": "customers/3226096935/localServicesLeads/355471840",
+      "leadType": "MESSAGE",
+      "leadStatus": "NEW"
+    },
+    {
+      "id": "lsa:3226096935:355160528",
+      "Musteri": "+436763179145",
+      "Telefon": "+436763179145",
+      "Telefon2": null,
+      "Hizmet": "xcat:service_area_business_mover",
+      "Konum": "-",
+      "Tarih": "03.12.2026 09:57",
+      "Mesaj": "-",
+      "conversations": [],
+      "conversationCount": 0,
+      "lastConversationId": null,
+      "telegramSent": true,
+      "googleLeadId": "355160528",
+      "googleLeadResource": "customers/3226096935/localServicesLeads/355160528",
+      "leadType": "PHONE_CALL",
+      "leadStatus": "NEW"
+    },
     {
       "id": "lsa:3226096935:355282218",
       "Musteri": "+436604415885",
