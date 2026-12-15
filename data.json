@@ -1,6 +1,24 @@
 {
-  "updatedAt": "15.12.2026, 15:11:26",
+  "updatedAt": "15.12.2026, 18:01:21",
   "leads": [
+    {
+      "id": "lsa:3226096935:357795954",
+      "Musteri": "+4368110743694",
+      "Telefon": "+4368110743694",
+      "Telefon2": null,
+      "Hizmet": "xcat:service_area_business_mover",
+      "Konum": "Oberpullendorf",
+      "Tarih": "15.12.2026 19:55",
+      "Mesaj": "-",
+      "conversations": [],
+      "conversationCount": 0,
+      "lastConversationId": null,
+      "telegramSent": true,
+      "googleLeadId": "357795954",
+      "googleLeadResource": "customers/3226096935/localServicesLeads/357795954",
+      "leadType": "PHONE_CALL",
+      "leadStatus": "ACTIVE"
+    },
     {
       "id": "lsa:3226096935:357385163",
       "Musteri": "Kunde",
@@ -24,7 +42,8 @@
       "googleLeadId": "357385163",
       "googleLeadResource": "customers/3226096935/localServicesLeads/357385163",
       "leadType": "MESSAGE",
-      "leadStatus": "NEW"
+      "leadStatus": "ACTIVE",
+      "isMessageUpdate": false
     },
     {
       "id": "lsa:3226096935:356551787",
