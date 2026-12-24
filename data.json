@@ -1,6 +1,24 @@
 {
-  "updatedAt": "24.12.2026, 08:39:29",
+  "updatedAt": "24.12.2026, 09:16:18",
   "leads": [
+    {
+      "id": "lsa:3226096935:359255100",
+      "Musteri": "+436601070606",
+      "Telefon": "+436601070606",
+      "Telefon2": null,
+      "Hizmet": "xcat:service_area_business_mover",
+      "Konum": "Baden",
+      "Tarih": "24.12.2026 11:11",
+      "Mesaj": "-",
+      "conversations": [],
+      "conversationCount": 0,
+      "lastConversationId": null,
+      "telegramSent": true,
+      "googleLeadId": "359255100",
+      "googleLeadResource": "customers/3226096935/localServicesLeads/359255100",
+      "leadType": "PHONE_CALL",
+      "leadStatus": "ACTIVE"
+    },
     {
       "id": "lsa:3226096935:358708636",
       "Musteri": "+436764233405",
