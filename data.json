@@ -1,6 +1,31 @@
 {
-  "updatedAt": "28.12.2026, 00:56:31",
+  "updatedAt": "28.12.2026, 06:06:34",
   "leads": [
+    {
+      "id": "lsa:3226096935:359545720",
+      "Musteri": "+4366499527664",
+      "Telefon": "+4366499527664",
+      "Telefon2": null,
+      "Hizmet": "xcat:service_area_business_mover",
+      "Konum": "Wien",
+      "Tarih": "28.12.2026 08:01",
+      "Mesaj": "Guten Morgen, Ich wollte mal nachfragen wie voraus muss man/kann man euch buchen? Ich würde gerne am 2.1. umziehen, innerhalb von Wien - von 22. Bezirk nach 21. Bezirk. Es ist kein Möbel vorhanden, sondern nur mehrere Kartons und Koffers (Reise Tasche und paar Rucksacks). Über eure Antwort würde ich mich freuen. Mit freundlichen Grüßen Tatiana Sadlonova",
+      "conversations": [
+        {
+          "id": "3426875388",
+          "date": "2026-12-28 08:01:35.459804",
+          "time": "08:01",
+          "text": "Guten Morgen, Ich wollte mal nachfragen wie voraus muss man/kann man euch buchen? Ich würde gerne am 2.1. umziehen, innerhalb von Wien - von 22. Bezirk nach 21. Bezirk. Es ist kein Möbel vorhanden, sondern nur mehrere Kartons und Koffers (Reise Tasche und paar Rucksacks). Über eure Antwort würde ich mich freuen. Mit freundlichen Grüßen Tatiana Sadlonova"
+        }
+      ],
+      "conversationCount": 1,
+      "lastConversationId": "3426875388",
+      "telegramSent": true,
+      "googleLeadId": "359545720",
+      "googleLeadResource": "customers/3226096935/localServicesLeads/359545720",
+      "leadType": "MESSAGE",
+      "leadStatus": "NEW"
+    },
     {
       "id": "lsa:3226096935:359255100",
       "Musteri": "+436601070606",
