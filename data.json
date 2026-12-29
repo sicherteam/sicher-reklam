@@ -1,6 +1,31 @@
 {
-  "updatedAt": "29.12.2026, 09:11:41",
+  "updatedAt": "29.12.2026, 10:26:19",
   "leads": [
+    {
+      "id": "lsa:3226096935:359844228",
+      "Musteri": "+436766246610",
+      "Telefon": "+436766246610",
+      "Telefon2": null,
+      "Hizmet": "xcat:service_area_business_mover",
+      "Konum": "Wien",
+      "Tarih": "29.12.2026 12:18",
+      "Mesaj": "Hol dir WhatsApp! Sende private Nachrichten und teile Bilder, Videos und mehr. Diese Einladung läuft bald ab. https://whatsapp.com/dl/",
+      "conversations": [
+        {
+          "id": "3427304307",
+          "date": "2026-12-29 12:22:53.579143",
+          "time": "12:22",
+          "text": "Hol dir WhatsApp! Sende private Nachrichten und teile Bilder, Videos und mehr. Diese Einladung läuft bald ab. https://whatsapp.com/dl/"
+        }
+      ],
+      "conversationCount": 1,
+      "lastConversationId": "3427304307",
+      "telegramSent": true,
+      "googleLeadId": "359844228",
+      "googleLeadResource": "customers/3226096935/localServicesLeads/359844228",
+      "leadType": "PHONE_CALL",
+      "leadStatus": "ACTIVE"
+    },
     {
       "id": "lsa:3226096935:359841363",
       "Musteri": "+436601988827",
@@ -17,7 +42,8 @@
       "googleLeadId": "359841363",
       "googleLeadResource": "customers/3226096935/localServicesLeads/359841363",
       "leadType": "PHONE_CALL",
-      "leadStatus": "NEW"
+      "leadStatus": "NEW",
+      "isMessageUpdate": false
     },
     {
       "id": "lsa:3226096935:359545720",
