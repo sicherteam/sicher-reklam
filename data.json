@@ -1,6 +1,31 @@
 {
-  "updatedAt": "30.12.2026, 11:07:43",
+  "updatedAt": "30.12.2026, 13:06:22",
   "leads": [
+    {
+      "id": "lsa:3226096935:359701820",
+      "Musteri": "+4366565692109",
+      "Telefon": "+4366565692109",
+      "Telefon2": null,
+      "Hizmet": "xcat:service_area_business_mover",
+      "Konum": "Niederösterreich",
+      "Tarih": "30.12.2026 15:04",
+      "Mesaj": "Könnten Sie bitte am 05.01.27 in Niederösterreich eine große komplette modelleisenbahnplatte abholen und dann in 3335 weyer in den 2 Stock hinauftragen in die Wohnung? Ich würde Ihnen nach der Zustellung bei mir den Betrag für den Transport bei meiner Hausbank an Sie überweisen.",
+      "conversations": [
+        {
+          "id": "3427680708",
+          "date": "2026-12-30 15:04:26.738291",
+          "time": "15:04",
+          "text": "Könnten Sie bitte am 05.01.27 in Niederösterreich eine große komplette modelleisenbahnplatte abholen und dann in 3335 weyer in den 2 Stock hinauftragen in die Wohnung? Ich würde Ihnen nach der Zustellung bei mir den Betrag für den Transport bei meiner Hausbank an Sie überweisen."
+        }
+      ],
+      "conversationCount": 1,
+      "lastConversationId": "3427680708",
+      "telegramSent": true,
+      "googleLeadId": "359701820",
+      "googleLeadResource": "customers/3226096935/localServicesLeads/359701820",
+      "leadType": "MESSAGE",
+      "leadStatus": "NEW"
+    },
     {
       "id": "lsa:3226096935:359844228",
       "Musteri": "+436766246610",
