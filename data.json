@@ -1,6 +1,31 @@
 {
-  "updatedAt": "31.12.2026, 12:39:50",
+  "updatedAt": "31.12.2026, 16:56:21",
   "leads": [
+    {
+      "id": "lsa:3226096935:360271890",
+      "Musteri": "+436646197191",
+      "Telefon": "+436646197191",
+      "Telefon2": null,
+      "Hizmet": "local_move",
+      "Konum": "Eisenstadt",
+      "Tarih": "31.12.2026 18:53",
+      "Mesaj": "Hallo, ich ziehe innerhalb von Eisenstadt von einer Wohnung in eine andere. Ca. 55qm. Ich hätte gerne einen Kostenvoranschlag für die Übersiedelung.",
+      "conversations": [
+        {
+          "id": "3428380420",
+          "date": "2026-12-31 18:53:15.5017",
+          "time": "18:53",
+          "text": "Hallo, ich ziehe innerhalb von Eisenstadt von einer Wohnung in eine andere. Ca. 55qm. Ich hätte gerne einen Kostenvoranschlag für die Übersiedelung."
+        }
+      ],
+      "conversationCount": 1,
+      "lastConversationId": "3428380420",
+      "telegramSent": true,
+      "googleLeadId": "360271890",
+      "googleLeadResource": "customers/3226096935/localServicesLeads/360271890",
+      "leadType": "MESSAGE",
+      "leadStatus": "NEW"
+    },
     {
       "id": "lsa:3226096935:359701820",
       "Musteri": "+4366565692109",
