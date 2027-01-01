@@ -1,5 +1,5 @@
 {
-  "updatedAt": "1.1.2027, 08:34:58",
+  "updatedAt": "1.1.2027, 14:01:10",
   "leads": [
     {
       "id": "lsa:3226096935:360271890",
@@ -35,23 +35,29 @@
       "Hizmet": "xcat:service_area_business_mover",
       "Konum": "Niederösterreich",
       "Tarih": "30.12.2026 15:04",
-      "Mesaj": "Könnten Sie bitte am 05.01.27 in Niederösterreich eine große komplette modelleisenbahnplatte abholen und dann in 3335 weyer in den 2 Stock hinauftragen in die Wohnung? Ich würde Ihnen nach der Zustellung bei mir den Betrag für den Transport bei meiner Hausbank an Sie überweisen.",
+      "Mesaj": "Könnten Sie bitte am 05.01.27 in Niederösterreich eine große komplette modelleisenbahnplatte abholen und dann in 3335 weyer in den 2 Stock hinauftragen in die Wohnung? Ich würde Ihnen nach der Zustellung bei mir den Betrag für den Transport bei meiner Hausbank an Sie überweisen.\n\nKönnten Sie bitte am 11.01.2027 um 09:30 Uhr in Niederösterreich eine komplette modelleisenbahnplatte +Zubehör abholen und dann in Weyer in den 2 Stock hinauftragen in die Wohnung? Ich würde Ihnen nach der Zustellung bei mir den Betrag für den Transport Auftrag bei meiner Bank an Sie überweisen?",
       "conversations": [
         {
           "id": "3427680708",
           "date": "2026-12-30 15:04:26.738291",
           "time": "15:04",
           "text": "Könnten Sie bitte am 05.01.27 in Niederösterreich eine große komplette modelleisenbahnplatte abholen und dann in 3335 weyer in den 2 Stock hinauftragen in die Wohnung? Ich würde Ihnen nach der Zustellung bei mir den Betrag für den Transport bei meiner Hausbank an Sie überweisen."
+        },
+        {
+          "id": "3428214591",
+          "date": "2027-01-01 15:57:30.184054",
+          "time": "15:57",
+          "text": "Könnten Sie bitte am 11.01.2027 um 09:30 Uhr in Niederösterreich eine komplette modelleisenbahnplatte +Zubehör abholen und dann in Weyer in den 2 Stock hinauftragen in die Wohnung? Ich würde Ihnen nach der Zustellung bei mir den Betrag für den Transport Auftrag bei meiner Bank an Sie überweisen?"
         }
       ],
-      "conversationCount": 1,
-      "lastConversationId": "3427680708",
+      "conversationCount": 2,
+      "lastConversationId": "3428214591",
       "telegramSent": true,
       "googleLeadId": "359701820",
       "googleLeadResource": "customers/3226096935/localServicesLeads/359701820",
       "leadType": "MESSAGE",
       "leadStatus": "NEW",
-      "isMessageUpdate": false
+      "isMessageUpdate": true
     },
     {
       "id": "lsa:3226096935:359844228",
