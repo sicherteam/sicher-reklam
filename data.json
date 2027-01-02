@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2.1.2027, 14:46:26",
+  "updatedAt": "2.1.2027, 15:21:20",
   "leads": [
+    {
+      "id": "lsa:3226096935:360146015",
+      "Musteri": "+436647954775",
+      "Telefon": "+436647954775",
+      "Telefon2": null,
+      "Hizmet": "moving_transportation",
+      "Konum": "Burgenland",
+      "Tarih": "02.01.2027 17:18",
+      "Mesaj": "-",
+      "conversations": [],
+      "conversationCount": 0,
+      "lastConversationId": null,
+      "telegramSent": true,
+      "googleLeadId": "360146015",
+      "googleLeadResource": "customers/3226096935/localServicesLeads/360146015",
+      "leadType": "PHONE_CALL",
+      "leadStatus": "NEW"
+    },
     {
       "id": "lsa:3226096935:360271890",
       "Musteri": "+436646197191",
