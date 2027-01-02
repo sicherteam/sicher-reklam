@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2.1.2027, 15:21:20",
+  "updatedAt": "2.1.2027, 17:45:01",
   "leads": [
     {
       "id": "lsa:3226096935:360146015",
@@ -17,7 +17,8 @@
       "googleLeadId": "360146015",
       "googleLeadResource": "customers/3226096935/localServicesLeads/360146015",
       "leadType": "PHONE_CALL",
-      "leadStatus": "NEW"
+      "leadStatus": "NEW",
+      "isMessageUpdate": false
     },
     {
       "id": "lsa:3226096935:360271890",
